@@ -4,6 +4,8 @@ All notable changes to the project ([Keep a Changelog](https://keepachangelog.co
 
 ## [Unreleased]
 
+- Fixed the language button on the installer welcome and terms screens so users can switch back to Polish. The terms themselves remain available in English and Russian.
+
 ## [1.3.6] - 2026-12-17
 
 StickerPaste: a picked sticker goes with your next message; StreamerModeOnStream, NoOnboardingDelay and BetterSettings work again on Windows 2.0.x; AlwaysAnimate plays the DM profile panel's banner (thanks FedericoDalessandro); Canary 2.0.101917 opens without early access again; Linux and macOS fixes.
